@@ -16,4 +16,7 @@ func main() {
 	fmt.Println(*name1)
 	fmt.Println(*name2)
 
+	fmt.Printf("secret: %s\n", *name)
+	fmt.Printf("b: %s\n", *name1)
+	fmt.Printf("c: %s\n", *name2)
 }
